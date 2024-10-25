@@ -56,7 +56,7 @@ Per utilizzare il comando **CARD** dovete, in testa al programma, assegnare ad u
 ```
 disabilita i tasti shift e commodore (passaggio maiuscolo/minuscolo) e abilita il nuovo set di caratteri che contiene, oltre alle lettere, ai numeri e agli altri simboli non grafici, es:
 ```Basic
-**!"#$%&'()+-£**
+!"#$%&'()+-£
 ```
 i simboli grafici ridefiniti per disegnare le carte.
 
