@@ -13,9 +13,9 @@ Image.
 _Nell'immagine un esempio di carte da gioco stampate in modo "random" come sfondo iniziale del gioco "Briscola" scritto in Basic sfruttando il programma CARD._
 
 ## STRUTTURA DEL PROGRAMMA CARD CON IL BASIC V2
-Il programma CARD e' costituito da due files prg: **CARD SIMBOLS** e **CARD ROUTINES**.
+Il programma CARD e' costituito da due files prg: **CARD SYMBOLS** e **CARD ROUTINES**.
 
-Il file **CARD SIMBOLS** contiene i dati dei simboli grafici ridefiniti e prima di essere caricato in memoria ha bisogno che questa sia protetta dall'utilizzo del BASIC con
+Il file **CARD SYMBOLS** contiene i dati dei simboli grafici ridefiniti e prima di essere caricato in memoria ha bisogno che questa sia protetta dall'utilizzo del BASIC con
 
 ```Basic
 POKE44,16
@@ -176,7 +176,7 @@ Per il nastro:
 
 In questo modo le routines di **CARD** verranno caricate nelle locazioni da **4096** a **4732** invece che da **49152** a **49788**.
 
-Per poterle utilizzare pero' e' bene che questa zona di memoria sia protetta dall'utilizzo del BASIC, quindi prima ancora di caricare il file "CARD SIMBOLS" dovete dare i comandi POKE43,126 e POKE44,18. Dopodiche' potete caricare i files "CARD SIMBOLS" e "CARD ROUTINES" e dare i comandi POKE4733,0 e NEW. Ricordatevi pero' di modificare l'assegnazione K1=49152 in testa al programma con K1=4096.
+Per poterle utilizzare pero' e' bene che questa zona di memoria sia protetta dall'utilizzo del BASIC, quindi prima ancora di caricare il file "CARD SYMBOLS" dovete dare i comandi POKE43,126 e POKE44,18. Dopodiche' potete caricare i files "CARD SYMBOLS" e "CARD ROUTINES" e dare i comandi POKE4733,0 e NEW. Ricordatevi pero' di modificare l'assegnazione K1=49152 in testa al programma con K1=4096.
 
 ## UTILIZZO DI CARD DA LINGUAGGIO MACCHINA
 
