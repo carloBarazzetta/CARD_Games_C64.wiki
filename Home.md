@@ -7,9 +7,9 @@
 ### A COSA SERVE IL PROGRAMMA "CARD"
 Il programma **CARD** serve per disegnare le carte da gioco sullo schermo.
 Le carte sono visualizzate con simboli grafici ridefiniti. E' possibile visualizzare ogni tipo di carta in ogni parte del video.
-Image.
 
 ![./Briscola_bordo](./Briscola_bordo.png)
+
 _Nell'immagine un esempio di carte da gioco stampate in modo "random" come sfondo iniziale del gioco "Briscola" scritto in Basic sfruttando il programma CARD._
 
 ## STRUTTURA DEL PROGRAMMA CARD CON IL BASIC V2

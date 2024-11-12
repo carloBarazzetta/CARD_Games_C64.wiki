@@ -5,9 +5,9 @@
 ### A COSA SERVE IL PROGRAMMA "CARD"
 Il programma **CARD** serve per disegnare le carte da gioco sullo schermo.
 Le carte sono visualizzate con simboli grafici ridefiniti. E' possibile visualizzare ogni tipo di carta in ogni parte del video.
-Image.
 
 ![./Briscola_bordo](./Briscola_bordo.png)
+
 _Nell'immagine un esempio di carte da gioco stampate in modo "random" come sfondo iniziale del gioco "Briscola" scritto in Basic sfruttando il programma CARD._
 
 ## STRUTTURA DEL PROGRAMMA CARD CON IL BASIC V2
@@ -218,7 +218,9 @@ Se si vuole ad esempio cambiare il comando CARD con il comando CARTA basta asseg
 
 Un ultimo avvertimento: nel nuovo comando (es. **CARTA**) non devono essere presenti comandi BASIC, altrimenti questo nuovo  comando non potra' essere utilizzato (es. se il comando **CARD** viene sostituito con **PRINTCAR** non potra' essere utilizzato perche' il computer interpretera' tale comando come un **PRINT CAR**, cioe' come un "stampa il contenuto della variabile CAR").
 
-Nell’immagine il “desktop” del gioco Poker 4
+![./Briscola_desktop](./Briscola_desktop.png)
+
+_Nell’immagine il “desktop” del gioco Poker 4_
 
 ## APPENDICE: TABELLA DEI SIMBOLI GRAFICI DI CARD
 
