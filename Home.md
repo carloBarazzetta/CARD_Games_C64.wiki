@@ -8,9 +8,9 @@
 Il programma **CARD** serve per disegnare le carte da gioco sullo schermo.
 Le carte sono visualizzate con simboli grafici ridefiniti. E' possibile visualizzare ogni tipo di carta in ogni parte del video.
 
-![./Briscola_bordo](./Briscola_bordo.png)
+![./Briscola2_bordo](./Briscola2_bordo.png)
 
-_Nell'immagine un esempio di carte da gioco stampate in modo "random" come sfondo iniziale del gioco "Briscola" scritto in Basic sfruttando il programma CARD._
+_Nell'immagine un esempio di carte da gioco stampate in modo "random" come sfondo iniziale del gioco "Briscola 2" scritto in BASIC sfruttando il programma CARD._
 
 ## STRUTTURA DEL PROGRAMMA CARD CON IL BASIC V2
 Il programma CARD e' costituito da due files prg: **CARD SYMBOLS** e **CARD ROUTINES**.
@@ -124,9 +124,9 @@ K1+232: sostituisce il comando CARD (es. CARD0,1,2,3 può essere sostituito con 
 
 K1+269: ridisegna la carta precedentemente disegnata (I valori dei parametri dell'ultima carta disegnata si trovano nelle locazioni da K1+132 a K1+135 compresa).
 
-![./Briscola_desktop](./Briscola_desktop.png)
+![./Briscola2_desktop](./Briscola2_desktop.png)
 
-_Nell’immagine il “desktop” del gioco “Briscola”_
+_Nell’immagine il “desktop” del gioco “Briscola 2”_
 
 ## CAMBIARE I COLORI DELLE CARTE COPERTE
 
