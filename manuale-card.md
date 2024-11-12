@@ -13,7 +13,7 @@ _Nell'immagine un esempio di carte da gioco stampate in modo "random" come sfond
 ## STRUTTURA DEL PROGRAMMA CARD CON IL BASIC V2
 Il programma CARD e' costituito da due files prg: **CARD SIMBOLS** e **CARD ROUTINES**.
 
-Il file **CARD SIMBOLS** contiene i dati dei simboli grafici ridefiniti e prima di essere caricato in memoria ha bisogno che questa sia protetta dall'utilizzo del BASIC con
+Il file **CARD SYMBOLS** contiene i dati dei simboli grafici ridefiniti e prima di essere caricato in memoria ha bisogno che questa sia protetta dall'utilizzo del BASIC con
 
 ```Basic
 POKE44,16
