@@ -1,17 +1,17 @@
 ﻿# PROGRAMMA "CARD" PER COMMODORE 64 - BASIC V2
 
-# MANUALE D'USO
+## MANUALE D'USO
 
 ### A COSA SERVE IL PROGRAMMA "CARD"
 Il programma **CARD** serve per disegnare le carte da gioco sullo schermo.
-Le carte sono visualizzate con simboli grafici ridefiniti. E' possibile visualizzare ogni tipo di carta in ogni parte del video.
+Le carte sono visualizzate con simboli grafici ridefiniti. è possibile visualizzare ogni tipo di carta in ogni parte del video.
 
 ![./Briscola2_bordo](./Briscola2_bordo.png)
 
 _Nell'immagine un esempio di carte da gioco stampate in modo "random" come sfondo iniziale del gioco "Briscola 2" scritto in BASIC sfruttando il programma CARD._
 
 ## STRUTTURA DEL PROGRAMMA CARD CON IL BASIC V2
-Il programma CARD e' costituito da due files prg: **CARD SYMBOLS** e **CARD ROUTINES**.
+Il programma CARD è costituito da due files prg: **CARD SYMBOLS** e **CARD ROUTINES**.
 
 Il file **CARD SYMBOLS** contiene i dati dei simboli grafici ridefiniti e prima di essere caricato in memoria ha bisogno che questa sia protetta dall'utilizzo del BASIC con
 
@@ -58,7 +58,7 @@ disabilita i tasti shift e commodore (passaggio maiuscolo/minuscolo) e abilita i
 ```
 i simboli grafici ridefiniti per disegnare le carte.
 
-**ATTENZIONE:** se l'istruzione **THEN** e' seguita da **CARD** bisogna aggiungere un ":" (due punti) tra le due istruzioni per non provocare un ?SYNTAX ERROR.
+**ATTENZIONE:** se l'istruzione **THEN** è seguita da **CARD** bisogna aggiungere un ":" (due punti) tra le due istruzioni per non provocare un ?SYNTAX ERROR.
 es:
 ```Basic
 IFA<0THEN:CARD0,1,2,3
@@ -66,7 +66,7 @@ IFA<0THEN:CARD0,1,2,3
 
 ## I 4 PARAMETRI DEL COMANDO CARD
 
-Il comando **CARD** e' seguito da 4 parametri numerici separati da virgole.
+Il comando **CARD** è seguito da 4 parametri numerici separati da virgole.
 
 I primi due parametri indicano la posizione X e Y dello schermo nella quale verrà visualizzato l'angolo superiore sinistro della carta (es. se tutti e due i parametri sono zero, la carta viene visualizzata nell'angolo in alto a sinistra dello schermo).
 
@@ -82,9 +82,9 @@ Il quarto ed ultimo parametro si riferisce al seme della carta: 0=**picche**; 1=
 
 Nel caso in cui però la carta da visualizzare fosse quella coperta (terzo parametro=15) l'ultimo parametro si riferisce al mazzo che si utilizza: 1=mazzo blu; 2=mazzo rosso.
 
-Nel caso invece che la carta da visualizzare sia il jolly, questa sarà nera o rossa a seconda del seme che si mette nell' ultimo parametro (se l'ultimo parametro e' 0 o 1, cioè picche o fiori, il jolly verrà nero, viceversa sarà rosso).
+Nel caso invece che la carta da visualizzare sia il jolly, questa sarà nera o rossa a seconda del seme che si mette nell' ultimo parametro (se l'ultimo parametro è 0 o 1, cioè picche o fiori, il jolly verrà nero, viceversa sarà rosso).
 
-Infine se la carta da visualizzare e' quella che "cancella", l'ultimo parametro può assumere un qualsiasi valore compreso fra 0 incluso e 4 escluso, ma non può essere omesso.
+Infine se la carta da visualizzare è quella che "cancella", l'ultimo parametro può assumere un qualsiasi valore compreso fra 0 incluso e 4 escluso, ma non può essere omesso.
 
 Il programma qui sotto visualizza continuamente una carta qualsiasi (tranne quella che cancella) in una qualsiasi parte del video usando la funzione
 ```Basic
@@ -128,7 +128,7 @@ _Nell’immagine il “desktop” del gioco “Briscola 2”_
 
 ## CAMBIARE I COLORI DELLE CARTE COPERTE
 
-Quando si visualizza una carta coperta (terzo parametro=15) questa viene visualizzata blu o rossa a seconda del numero del mazzo che mettiamo nell'ultimo parametro (1=mazzo blu, 2=mazzo rosso). Questi due colori sono specificati nelle locazioni K1+136 (che contiene 6, cioe' blu) e K1+137 (che contiene 2, cioè rosso). Modificando il contenuto di queste due locazioni si potra' cambiare il colore dei due mazzi. Es:
+Quando si visualizza una carta coperta (terzo parametro=15) questa viene visualizzata blu o rossa a seconda del numero del mazzo che mettiamo nell'ultimo parametro (1=mazzo blu, 2=mazzo rosso). Questi due colori sono specificati nelle locazioni K1+136 (che contiene 6, cioè blu) e K1+137 (che contiene 2, cioè rosso). Modificando il contenuto di queste due locazioni si potra' cambiare il colore dei due mazzi. Es:
 ```Basic
 POKEK1+136,5
 ```
@@ -136,11 +136,11 @@ cambia il colore del mazzo 1 da blu in verde.
 
 ## USO DEL COMANDO CARD CON BASIC ESPANSI
 
-Se si vuole utilizzare il programma **CARD** con BASIC espansi non si deve abilitare il comando **CARD** (**SYSK1+138**) perche' questo funziona solo con il BASIC V2.
+Se si vuole utilizzare il programma **CARD** con BASIC espansi non si deve abilitare il comando **CARD** (**SYSK1+138**) perchè questo funziona solo con il BASIC V2.
 
 Si deve invece utilizzare la routine **K1+232** che in pratica sostituisce tale comando (vedi ELENCO DELLE ROUTINES DI CARD).
 
-Come esempio e' riportato qui sotto il programma precedentemente descritto utilizzando al posto del comando CARD la routine K1+232.
+Come esempio è riportato qui sotto il programma precedentemente descritto utilizzando al posto del comando CARD la routine K1+232.
 
 ```Basic
 10 K1=49152
@@ -154,7 +154,7 @@ Come esempio e' riportato qui sotto il programma precedentemente descritto utili
 
 Le routines di **CARD** sono allocate nelle locazioni da **49152** a **49788** compresa.
 
-Nel caso in cui vogliate spostarle in un'altra zona di memoria perche' quella utilizzata normalmente (da 49152 a 49788 appunto) deve essere utilizzata o dall'espansione BASIC o da altre routines, potete farlo tramite il comando N dello ZOOM monitor. Se ad esempio volete che le vostre CARD ROUTINES vengano caricate nelle locazioni da 4096 a 4732 dovete agire nel seguente modo:
+Nel caso in cui vogliate spostarle in un'altra zona di memoria perchè quella utilizzata normalmente (da 49152 a 49788 appunto) deve essere utilizzata o dall'espansione BASIC o da altre routines, potete farlo tramite il comando N dello ZOOM monitor. Se ad esempio volete che le vostre CARD ROUTINES vengano caricate nelle locazioni da 4096 a 4732 dovete agire nel seguente modo:
 
 Per il disco:
 
@@ -174,7 +174,7 @@ Per il nastro:
 
 In questo modo le routines di **CARD** verranno caricate nelle locazioni da **4096** a **4732** invece che da **49152** a **49788**.
 
-Per poterle utilizzare pero' e' bene che questa zona di memoria sia protetta dall'utilizzo del BASIC, quindi prima ancora di caricare il file "CARD SYMBOLS" dovete dare i comandi POKE43,126 e POKE44,18. Dopodiche' potete caricare i files "CARD SYMBOLS" e "CARD ROUTINES" e dare i comandi POKE4733,0 e NEW. Ricordatevi pero' di modificare l'assegnazione K1=49152 in testa al programma con K1=4096.
+Per poterle utilizzare pero' è bene che questa zona di memoria sia protetta dall'utilizzo del BASIC, quindi prima ancora di caricare il file "CARD SYMBOLS" dovete dare i comandi POKE43,126 e POKE44,18. Dopodichè potete caricare i files "CARD SYMBOLS" e "CARD ROUTINES" e dare i comandi POKE4733,0 e NEW. Ricordatevi pero' di modificare l'assegnazione K1=49152 in testa al programma con K1=4096.
 
 ## UTILIZZO DI CARD DA LINGUAGGIO MACCHINA
 
@@ -184,13 +184,13 @@ Prima di chiamare questa routine pero' assicuratevi che il modo decimale sia dis
 
 ## SOSTITUZIONE DEL COMANDO CARD
 
-E' possibile sostituire il comando **CARD** con un qualsiasi altro comando (es. CARTA) purche' non piu' lungo di 8 caratteri.
+è possibile sostituire il comando **CARD** con un qualsiasi altro comando (es. CARTA) purchè non piu' lungo di 8 caratteri.
 
-Tale comando e' registrato nelle locazioni da **K1+120** a **K1+127** sotto forma di codice ASCII.
+Tale comando è registrato nelle locazioni da **K1+120** a **K1+127** sotto forma di codice ASCII.
 
-L'ultimo carattere del comando (es. la D nel caso di CARD) e' contrassegnato dall'avere il bit piu' significativo (MSB) a 1.
+L'ultimo carattere del comando (es. la D nel caso di CARD) è contrassegnato dall'avere il bit piu' significativo (MSB) a 1.
 
-Qui sotto e' mostrato il listato di una subroutine BASIC che, se richiamata, sostituisce al comando CARD il comando che e' presente nella variabile A$.
+Qui sotto è mostrato il listato di una subroutine BASIC che, se richiamata, sostituisce al comando CARD il comando che è presente nella variabile A$.
 
 ```Basic
 10000 IFLEN(A$)=0ORLEN(A$)>8THENSTOP
@@ -200,7 +200,7 @@ Qui sotto e' mostrato il listato di una subroutine BASIC che, se richiamata, sos
 10040 RETURN
 ```
 
-Se si vuole ad esempio cambiare il comando CARD con il comando CARTA basta assegnare ad A$ la stringa "CARTA" (A$="CARTA") e chiamare la subroutine con GOSUB10000. Dopodiche' per visualizzare le carte usate il comando CARTA invece di CARD. Qui sotto e' riportato il listato precedentemente descritto utilizzando al posto del comando CARD il comando CARTA.
+Se si vuole ad esempio cambiare il comando CARD con il comando CARTA basta assegnare ad A$ la stringa "CARTA" (A$="CARTA") e chiamare la subroutine con GOSUB10000. Dopodichè per visualizzare le carte usate il comando CARTA invece di CARD. Qui sotto è riportato il listato precedentemente descritto utilizzando al posto del comando CARD il comando CARTA.
 
 ```Basic
 10 K1=49152
@@ -216,7 +216,7 @@ Se si vuole ad esempio cambiare il comando CARD con il comando CARTA basta asseg
 10040 RETURN
 ```
 
-Un ultimo avvertimento: nel nuovo comando (es. **CARTA**) non devono essere presenti comandi BASIC, altrimenti questo nuovo  comando non potra' essere utilizzato (es. se il comando **CARD** viene sostituito con **PRINTCAR** non potra' essere utilizzato perche' il computer interpretera' tale comando come un **PRINT CAR**, cioe' come un "stampa il contenuto della variabile CAR").
+Un ultimo avvertimento: nel nuovo comando (es. **CARTA**) non devono essere presenti comandi BASIC, altrimenti questo nuovo  comando non potra' essere utilizzato (es. se il comando **CARD** viene sostituito con **PRINTCAR** non potra' essere utilizzato perchè il computer interpretera' tale comando come un **PRINT CAR**, cioè come un "stampa il contenuto della variabile CAR").
 
 ![./Poker_desktop](./Poker_desktop.png)
 
@@ -264,4 +264,4 @@ _Nell’immagine il “desktop” del gioco Poker 4_
 
 Si noti come i simboli standard non grafici del Commodore 64 (lettere, numeri e altri tipo !"#$%&') vengano riportati tali e quali in questo nuovo set di caratteri in modo tale che oltre alle carte possano essere visualizzati anche messaggi e numeri.
 
-### Copyright (c) 1985-2024 - Carlo & Lorenzo Barazzetta
+### Copyright (c) 1985-2026 - Carlo & Lorenzo Barazzetta
