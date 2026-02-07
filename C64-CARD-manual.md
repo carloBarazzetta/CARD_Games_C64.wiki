@@ -264,7 +264,7 @@ _In the image above, the "desktop" of the game Poker 4_
 |192 to 212|jack symbols|
 |213 to 233|queen symbols|
 |234 to 254|king symbols|
-|255|empty (not used)|
+|255|€ - euro symbol|
 
 Note how the standard non-graphic symbols of the Commodore 64 (letters, numbers, and others like !"#$%&') are kept unchanged in this new character set so that in addition to cards, messages and numbers can also be displayed.
 

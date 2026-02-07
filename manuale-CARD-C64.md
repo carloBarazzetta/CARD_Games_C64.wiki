@@ -260,7 +260,7 @@ _Nell’immagine il “desktop” del gioco Poker 4_
 |da 192 a 212|simboli fante|
 |da 213 a 233|simboli donna|
 |da 234 a 254|simboli re|
-|         255|vuoto (non usato)|
+|         255|€ - simbolo euro|
 
 Si noti come i simboli standard non grafici del Commodore 64 (lettere, numeri e altri tipo !"#$%&') vengano riportati tali e quali in questo nuovo set di caratteri in modo tale che oltre alle carte possano essere visualizzati anche messaggi e numeri.
 
