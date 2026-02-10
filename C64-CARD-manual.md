@@ -138,6 +138,35 @@ POKEK1+136,5
 ```
 changes the color of deck 1 from blue to green.
 
+## CARD ROUTINES 2 - OFF-SCREEN CLIPPING
+
+A second version of the CARD ROUTINES is available: **CARD ROUTINES 2**, which extends the CARD command to support off-screen coordinates with automatic clipping.
+
+With the original CARD ROUTINES, the X position must be between 0 and 33 and Y between 0 and 16, so the card is always fully visible on screen. With **CARD ROUTINES 2**, X can range from **-6 to 39** and Y from **-8 to 24**, allowing cards to be drawn partially off-screen. The portion of the card that falls outside the visible screen area is automatically clipped.
+
+CARD ROUTINES 2 is fully backward-compatible: existing programs that use coordinates within the original range work without any change.
+
+To use CARD ROUTINES 2 instead of the original, simply load the file **CARD ROUTINES 2** in place of **CARD ROUTINES**:
+```Basic
+LOAD"CARD ROUTINES 2",8,1
+```
+
+The loading sequence and all routines (K1+138, K1+150, K1+169, K1+232, K1+269) work exactly the same way. The only difference is the extended coordinate range for the X and Y parameters.
+
+The program below continuously displays a random card in a random position using the extended range:
+
+```Basic
+10 K1=49152
+20 PRINTCHR$(147):POKE53280,0:POKE53281,1
+30 SYSK1+138:REM ENABLE CARD COMMAND
+40 CARDINT(RND(0)*46)-6,INT(RND(0)*33)-8,RND(0)*14+1,RND(0)*4
+50 GOTO40
+```
+
+![./Test-clipping-border](./Test-clipping-border.png)
+
+_In the image above, 100 random cards drawn with the new extended coordinates. Cards near the screen edges are automatically clipped._
+
 ## USING THE CARD COMMAND WITH EXPANDED BASIC
 
 If you want to use the **CARD** program with expanded BASIC versions, you should not enable the **CARD** command (**SYSK1+138**) because it only works with BASIC V2.

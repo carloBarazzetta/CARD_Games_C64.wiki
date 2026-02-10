@@ -134,6 +134,35 @@ POKEK1+136,5
 ```
 cambia il colore del mazzo 1 da blu in verde.
 
+## CARD ROUTINES 2 - CLIPPING FUORI SCHERMO
+
+Una seconda versione delle CARD ROUTINES è disponibile: **CARD ROUTINES 2**, che estende il comando CARD per supportare coordinate fuori schermo con clipping automatico.
+
+Con le CARD ROUTINES originali, la posizione X deve essere compresa tra 0 e 33 e Y tra 0 e 16, quindi la carta è sempre interamente visibile sullo schermo. Con **CARD ROUTINES 2**, X può andare da **-6 a 39** e Y da **-8 a 24**, permettendo di disegnare carte parzialmente fuori schermo. La parte della carta che cade fuori dall'area visibile viene automaticamente ritagliata.
+
+CARD ROUTINES 2 è completamente retrocompatibile: i programmi esistenti che usano coordinate nell'intervallo originale funzionano senza alcuna modifica.
+
+Per usare CARD ROUTINES 2 al posto dell'originale, basta caricare il file **CARD ROUTINES 2** al posto di **CARD ROUTINES**:
+```Basic
+LOAD"CARD ROUTINES 2",8,1
+```
+
+La sequenza di caricamento e tutte le routine (K1+138, K1+150, K1+169, K1+232, K1+269) funzionano esattamente allo stesso modo. L'unica differenza è l'intervallo esteso delle coordinate per i parametri X e Y.
+
+Il programma qui sotto visualizza continuamente una carta random in una posizione random usando l'intervallo esteso:
+
+```Basic
+10 K1=49152
+20 PRINTCHR$(147):POKE53280,0:POKE53281,1
+30 SYSK1+138:REM ABILITA COMANDO CARD
+40 CARDINT(RND(0)*46)-6,INT(RND(0)*33)-8,RND(0)*14+1,RND(0)*4
+50 GOTO40
+```
+
+![./Test-clipping-border](./Test-clipping-border.png)
+
+_Nell'immagine, 100 carte random disegnate con le nuove coordinate estese. Le carte vicine ai bordi dello schermo vengono automaticamente ritagliate._
+
 ## USO DEL COMANDO CARD CON BASIC ESPANSI
 
 Se si vuole utilizzare il programma **CARD** con BASIC espansi non si deve abilitare il comando **CARD** (**SYSK1+138**) perchè questo funziona solo con il BASIC V2.
