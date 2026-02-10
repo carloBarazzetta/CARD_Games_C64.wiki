@@ -249,7 +249,35 @@ Un ultimo avvertimento: nel nuovo comando (es. **CARTA**) non devono essere pres
 
 ![./Poker_desktop](./Poker_desktop.png)
 
-_Nell’immagine il “desktop” del gioco Poker 4_
+_Nell'immagine il "desktop" del gioco Poker 4_
+
+## SET COMPLETO DELLE CARTE
+
+Tutte le carte renderizzate dalla libreria CARD su Commodore 64.
+
+### Carte standard
+
+| Valore | Picche ♠ | Fiori ♣ | Quadri ♦ | Cuori ♥ |
+|:------:|:--------:|:-------:|:--------:|:-------:|
+| A | ![card-01-spades](./cards/card-01-spades_medium.png) | ![card-01-clubs](./cards/card-01-clubs_medium.png) | ![card-01-diamonds](./cards/card-01-diamonds_medium.png) | ![card-01-hearts](./cards/card-01-hearts_medium.png) |
+| 2 | ![card-02-spades](./cards/card-02-spades_medium.png) | ![card-02-clubs](./cards/card-02-clubs_medium.png) | ![card-02-diamonds](./cards/card-02-diamonds_medium.png) | ![card-02-hearts](./cards/card-02-hearts_medium.png) |
+| 3 | ![card-03-spades](./cards/card-03-spades_medium.png) | ![card-03-clubs](./cards/card-03-clubs_medium.png) | ![card-03-diamonds](./cards/card-03-diamonds_medium.png) | ![card-03-hearts](./cards/card-03-hearts_medium.png) |
+| 4 | ![card-04-spades](./cards/card-04-spades_medium.png) | ![card-04-clubs](./cards/card-04-clubs_medium.png) | ![card-04-diamonds](./cards/card-04-diamonds_medium.png) | ![card-04-hearts](./cards/card-04-hearts_medium.png) |
+| 5 | ![card-05-spades](./cards/card-05-spades_medium.png) | ![card-05-clubs](./cards/card-05-clubs_medium.png) | ![card-05-diamonds](./cards/card-05-diamonds_medium.png) | ![card-05-hearts](./cards/card-05-hearts_medium.png) |
+| 6 | ![card-06-spades](./cards/card-06-spades_medium.png) | ![card-06-clubs](./cards/card-06-clubs_medium.png) | ![card-06-diamonds](./cards/card-06-diamonds_medium.png) | ![card-06-hearts](./cards/card-06-hearts_medium.png) |
+| 7 | ![card-07-spades](./cards/card-07-spades_medium.png) | ![card-07-clubs](./cards/card-07-clubs_medium.png) | ![card-07-diamonds](./cards/card-07-diamonds_medium.png) | ![card-07-hearts](./cards/card-07-hearts_medium.png) |
+| 8 | ![card-08-spades](./cards/card-08-spades_medium.png) | ![card-08-clubs](./cards/card-08-clubs_medium.png) | ![card-08-diamonds](./cards/card-08-diamonds_medium.png) | ![card-08-hearts](./cards/card-08-hearts_medium.png) |
+| 9 | ![card-09-spades](./cards/card-09-spades_medium.png) | ![card-09-clubs](./cards/card-09-clubs_medium.png) | ![card-09-diamonds](./cards/card-09-diamonds_medium.png) | ![card-09-hearts](./cards/card-09-hearts_medium.png) |
+| 10 | ![card-10-spades](./cards/card-10-spades_medium.png) | ![card-10-clubs](./cards/card-10-clubs_medium.png) | ![card-10-diamonds](./cards/card-10-diamonds_medium.png) | ![card-10-hearts](./cards/card-10-hearts_medium.png) |
+| J | ![card-11-spades](./cards/card-11-spades_medium.png) | ![card-11-clubs](./cards/card-11-clubs_medium.png) | ![card-11-diamonds](./cards/card-11-diamonds_medium.png) | ![card-11-hearts](./cards/card-11-hearts_medium.png) |
+| Q | ![card-12-spades](./cards/card-12-spades_medium.png) | ![card-12-clubs](./cards/card-12-clubs_medium.png) | ![card-12-diamonds](./cards/card-12-diamonds_medium.png) | ![card-12-hearts](./cards/card-12-hearts_medium.png) |
+| K | ![card-13-spades](./cards/card-13-spades_medium.png) | ![card-13-clubs](./cards/card-13-clubs_medium.png) | ![card-13-diamonds](./cards/card-13-diamonds_medium.png) | ![card-13-hearts](./cards/card-13-hearts_medium.png) |
+
+### Carte speciali
+
+| Jolly nero | Jolly rosso | Dorso blu | Dorso rosso |
+|:----------:|:-----------:|:---------:|:-----------:|
+| ![card-14-joker-black](./cards/card-14-joker-black_medium.png) | ![card-14-joker-red](./cards/card-14-joker-red_medium.png) | ![card-15-back-blue](./cards/card-15-back-blue_medium.png) | ![card-15-back-red](./cards/card-15-back-red_medium.png) |
 
 ## APPENDICE: TABELLA DEI SIMBOLI GRAFICI DI CARD
 
