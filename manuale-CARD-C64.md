@@ -247,7 +247,7 @@ Se si vuole ad esempio cambiare il comando CARD con il comando CARTA basta asseg
 
 Un ultimo avvertimento: nel nuovo comando (es. **CARTA**) non devono essere presenti comandi BASIC, altrimenti questo nuovo  comando non potra' essere utilizzato (es. se il comando **CARD** viene sostituito con **PRINTCAR** non potra' essere utilizzato perchè il computer interpretera' tale comando come un **PRINT CAR**, cioè come un "stampa il contenuto della variabile CAR").
 
-![./Poker_desktop](./Poker_desktop.png)
+![./Poker_desktop](./Poker_Desktop.png)
 
 _Nell'immagine il "desktop" del gioco Poker 4_
 

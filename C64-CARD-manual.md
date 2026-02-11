@@ -251,7 +251,7 @@ For example, if you want to change the CARD command to the CARTA command, just a
 
 One final warning: the new command (e.g., **CARTA**) must not contain BASIC commands, otherwise this new command cannot be used (e.g., if the **CARD** command is replaced with **PRINTCAR**, it cannot be used because the computer will interpret this command as a **PRINT CAR**, i.e., as a "print the contents of variable CAR").
 
-![./Poker_desktop](./Poker_desktop.png)
+![./Poker_desktop](./Poker_Desktop.png)
 
 _In the image above, the "desktop" of the game Poker 4_
 
