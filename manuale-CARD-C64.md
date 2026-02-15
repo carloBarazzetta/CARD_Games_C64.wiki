@@ -6,9 +6,9 @@
 Il programma **CARD** serve per disegnare le carte da gioco sullo schermo.
 Le carte sono visualizzate con simboli grafici ridefiniti. è possibile visualizzare ogni tipo di carta in ogni parte del video.
 
-![./Briscola2_bordo](./Briscola2_bordo.png)
+![./CARD_Games_Start](./CARD_Games_Start.gif)
 
-_Nell'immagine un esempio di carte da gioco stampate in modo "random" come sfondo iniziale del gioco "Briscola 2" scritto in BASIC sfruttando il programma CARD._
+_Nell'animazione un esempio di CARDS stampate in modo "random" come sfondo iniziale del gioco "Poker4-en" scritto in BASIC sfruttando il programma CARD (velocità in tempo reale)._
 
 ## STRUTTURA DEL PROGRAMMA CARD CON IL BASIC V2
 Il programma CARD è costituito da due files prg: **CARD SYMBOLS** e **CARD ROUTINES**.

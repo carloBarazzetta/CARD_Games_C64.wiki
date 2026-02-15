@@ -6,9 +6,9 @@
 The **CARD** program is used to draw playing cards on the screen.
 The cards are displayed using redefined graphic symbols. It is possible to display any type of card in any part of the screen.
 
-![./Briscola2_bordo](./Briscola2_bordo.png)
+![./CARD_Games_Start](./CARD_Games_Start.gif)
 
-_In the image above, an example of playing cards printed randomly as the initial background of the game "Briscola 2" written in BASIC using the CARD program._
+_In this animation, an example of CARDS printed randomly as the initial background of the "Poker4-en" game written in BASIC using the CARD program (real-time speed)._
 
 ## STRUCTURE OF THE CARD PROGRAM WITH BASIC V2
 The **CARD** program consists of two prg files: **CARD SYMBOLS** and **CARD ROUTINES**.
